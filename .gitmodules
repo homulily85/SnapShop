@@ -1,0 +1,6 @@
+[submodule "SnapShop-App"]
+	path = SnapShop-App
+	url = git@github.com:homulily85/SnapShop-App.git
+[submodule "SnapShop-backend"]
+	path = SnapShop-backend
+	url = git@github.com:homulily85/SnapShop-backend.git
